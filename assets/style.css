@@ -80,7 +80,8 @@ th:first-child { text-align: left; padding-left: 0; }
 tbody th { font-weight: 500; }
 thead th { font-weight: 800; border-bottom: 2px solid var(--ink); }
 th:last-child, td:last-child { background: var(--tint); }
-td { width: 5.5rem; font-weight: 800; }
+/* Wide columns on large screens, so the marks stay near the feature names. */
+td { width: clamp(5.5rem, 22vw, 17rem); font-weight: 800; }
 .yes { color: var(--brand); }
 .no { color: #736c87; }
 .note { margin-top: 1.5rem; color: var(--soft); }
